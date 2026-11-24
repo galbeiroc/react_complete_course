@@ -123,3 +123,13 @@ code {
 .accordion-item {
   background-color: #1e2130;
 }
+
+.accordion-item-content {
+  display: none;
+  padding: 1rem;
+  background-color: #2c344a;
+}
+
+.open {
+  display: block;
+}
