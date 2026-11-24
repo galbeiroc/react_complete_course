@@ -109,3 +109,17 @@ code {
   padding: 4px 8px;
   background: var(--code-bg);
 }
+
+.accordion {
+  margin: 2rem 0;
+  border: 1px solid #5d6273;
+  border-radius: 6px;
+  overflow: hidden;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.accordion-item {
+  background-color: #1e2130;
+}
