@@ -1191,3 +1191,9 @@ export default Input;
 ```
 
 With `useImperativeHandle` and `forwardRef` we can expose funcionalities from react component to its parent component. then use our component in the parent component through `refs` and trigger certain functionalities.
+
+### Patterns and Best Practices
+
+#### Compound Components
+
+Multiple components that don't work standalone but instead together
