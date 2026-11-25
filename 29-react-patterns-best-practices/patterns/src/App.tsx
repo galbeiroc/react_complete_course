@@ -1,5 +1,4 @@
-import Accordion from "./components/Accordion/Accordion"
-import AccordionItem from "./components/Accordion/AccordionItem"
+import Accordion from "./components/Accordion/Accordion";
 
 function App() {
   return (
@@ -8,22 +7,36 @@ function App() {
         <h1>Why work with us?</h1>
 
         <Accordion className="accordion">
-          <AccordionItem id="item1" className="accordion-item" title="We got 20 years of experience">
+          <Accordion.Item
+            id="item1"
+            className="accordion-item"
+            title="We got 20 years of experience"
+          >
             <article>
               <p>You can't go wrong with us.</p>
-              <p>We are in the bussiness of planning highy individualized vacation trips for more than 20 years</p>
+              <p>
+                We are in the bussiness of planning highy individualized
+                vacation trips for more than 20 years
+              </p>
             </article>
-          </AccordionItem>
-          <AccordionItem id="item2" className="accordion-item" title="We're working with local guides">
+          </Accordion.Item>
+          <Accordion.Item
+            id="item2"
+            className="accordion-item"
+            title="We're working with local guides"
+          >
             <article>
               <p>We are not doing this alone from our office.</p>
-              <p>Instead, we are working with local guides to ensure a safe a pleasant vacation.</p>
+              <p>
+                Instead, we are working with local guides to ensure a safe a
+                pleasant vacation.
+              </p>
             </article>
-          </AccordionItem>
+          </Accordion.Item>
         </Accordion>
       </section>
     </main>
-  )
+  );
 }
 
-export default App
+export default App;

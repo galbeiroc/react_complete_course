@@ -1,5 +1,6 @@
 import type { PropsWithChildren } from "react";
-import {AccordionContext} from "../../context/AccordionContext";
+import { AccordionContext } from "../../context/AccordionContext";
+import AccordionItem from "./AccordionItem";
 
 interface IAccordionProps {
   className: string;
@@ -11,7 +12,9 @@ export default function Accordion({
 }: PropsWithChildren<IAccordionProps>) {
   return (
     <AccordionContext>
-      <ul className={className}>{children}</ul>;
+      <ul className={className}>{children}</ul>
     </AccordionContext>
   );
 }
+
+Accordion.Item = AccordionItem;
