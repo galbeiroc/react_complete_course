@@ -7,11 +7,11 @@ function App() {
         <h1>Why work with us?</h1>
 
         <Accordion className="accordion">
-          <Accordion.Item className="accordion-item">
-            <Accordion.Title id="item1" className="accordion-item-title">
+          <Accordion.Item id="item1" className="accordion-item">
+            <Accordion.Title  className="accordion-item-title">
               We got 20 years of experience
             </Accordion.Title>
-            <Accordion.Content id="item1" className="accordion-item-content">
+            <Accordion.Content className="accordion-item-content">
               <article>
                 <p>You can't go wrong with us.</p>
                 <p>
@@ -21,11 +21,11 @@ function App() {
               </article>
             </Accordion.Content>
           </Accordion.Item>
-          <Accordion.Item className="accordion-item">
-            <Accordion.Title id="item2" className="accordion-item-title">
+          <Accordion.Item id="item2" className="accordion-item">
+            <Accordion.Title className="accordion-item-title">
               We're working with local guides
             </Accordion.Title>
-            <Accordion.Content id="item2" className="accordion-item-content">
+            <Accordion.Content className="accordion-item-content">
               <article>
                 <p>We are not doing this alone from our office.</p>
                 <p>

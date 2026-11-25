@@ -1196,4 +1196,5 @@ With `useImperativeHandle` and `forwardRef` we can expose funcionalities from re
 
 #### Compound Components
 
-Multiple components that don't work standalone but instead together
+`Compound Components` Pattern in React is a design pattern where a parent component works together with its child components to share an implicit state and behaviour. Instead of passing a long list of props, the parent manages the state and exposes flexible child components.
+Check folder _29-react-patterns-best-practices_

@@ -1,12 +1,13 @@
 import type { PropsWithChildren } from "react";
 import { useAccordionContext } from "../../hooks/useAccordionContext";
+import { useAccordionItemContext } from "./AccordionItem";
 
 export default function AccordionContent({
-  id,
   className,
   children,
-}: PropsWithChildren<{ id: string; className: string  }>) {
+}: PropsWithChildren<{ className: string  }>) {
   const { openItemId } = useAccordionContext();
+  const { id } = useAccordionItemContext();
 
   const isOpen = openItemId === id;
 
