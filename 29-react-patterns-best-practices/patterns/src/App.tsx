@@ -1,6 +1,7 @@
 import Accordion from "./components/Accordion/Accordion";
+import Place from "./components/SearchableList/Place";
 import SearchableList from "./components/SearchableList/SearchableList";
-import { PLACES } from "./constants/places";
+import { PLACES, type Item } from "./constants/places";
 
 function App() {
   return (
@@ -10,7 +11,7 @@ function App() {
 
         <Accordion className="accordion">
           <Accordion.Item id="item1" className="accordion-item">
-            <Accordion.Title  className="accordion-item-title">
+            <Accordion.Title className="accordion-item-title">
               We got 20 years of experience
             </Accordion.Title>
             <Accordion.Content className="accordion-item-content">
@@ -40,8 +41,16 @@ function App() {
         </Accordion>
       </section>
       <section>
-        <SearchableList items={PLACES} />
-        <SearchableList items={["item 1", "item 2"]} />
+        <SearchableList
+          items={PLACES}
+          itemKeyFn={(item: Item) => item.id}
+          renderItem={(item: Item) => <Place item={item} />}
+        />
+        <SearchableList
+          items={["item 1", "item 2"]}
+          itemKeyFn={(item: string) => item}
+          renderItem={(item: string) => <p>{item}</p>}
+        />
       </section>
     </main>
   );

@@ -11,8 +11,8 @@
   --shadow:
     rgba(0, 0, 0, 0.1) 0 10px 15px -3px, rgba(0, 0, 0, 0.05) 0 4px 6px -2px;
 
-  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
-  --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --sans: system-ui, "Segoe UI", Roboto, sans-serif;
+  --heading: system-ui, "Segoe UI", Roboto, sans-serif;
   --mono: ui-monospace, Consolas, monospace;
 
   font: 18px/145% var(--sans);
@@ -164,4 +164,28 @@ code {
   list-style: none;
   margin: 0;
   padding: 0;
+}
+
+.place {
+  display: flex;
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+
+.place img {
+  width: 5rem;
+  height: 5rem;
+  border-radius: 6px;
+  object-fit: cover;
+}
+
+.place h2 {
+  margin: 0;
+  font-size: 1.5rem;
+  color: #faf489;
+}
+
+.place p {
+  margin: 0.5rem 0;
+  color: #b3b5c6;
 }

@@ -4,7 +4,14 @@ import caribbeanImg from '../assets/caribbean-beach.jpg';
 import desertImg from '../assets/desert-dunes.jpg';
 import forestImg from '../assets/forest-waterfall.jpg';
 
-export const PLACES = [
+export interface Item {
+  id: string;
+  image: string;
+  title: string;
+  description: string;
+}
+
+export const PLACES: Item[] = [
   {
     id: 'african-savanna',
     image: savannaImg,
