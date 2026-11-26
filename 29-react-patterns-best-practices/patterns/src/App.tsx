@@ -1,4 +1,6 @@
 import Accordion from "./components/Accordion/Accordion";
+import SearchableList from "./components/SearchableList/SearchableList";
+import { PLACES } from "./constants/places";
 
 function App() {
   return (
@@ -36,6 +38,10 @@ function App() {
             </Accordion.Content>
           </Accordion.Item>
         </Accordion>
+      </section>
+      <section>
+        <SearchableList items={PLACES} />
+        <SearchableList items={["item 1", "item 2"]} />
       </section>
     </main>
   );
